@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>28 Degree Salon — Luxury Hair, Bridal &amp; Beauty | Ramesh Nagar, Delhi</title>
+  <meta name="description" content="28 Degree Unisex Salon — premium hair colour, bridal transformation, Botox &amp; skin renewal in Ramesh Nagar, Delhi. Experience luxury, not a service." />
+  <meta property="og:title" content="28 Degree Salon — Where Luxury Meets Transformation" />
+  <meta property="og:description" content="Premium hair colour, bridal makeovers, Botox &amp; skin renewal. Ramesh Nagar, Delhi." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1200&q=80" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Italiana&family=DM+Mono:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="index.css" />
+
+  <!-- JSON-LD Local Business -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "28 Degree Unisex Salon",
+    "image": "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1200&q=80",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "18-2, Bal Krishna Thapar Marg, Block E, Ramesh Nagar",
+      "addressLocality": "Delhi",
+      "postalCode": "110026",
+      "addressCountry": "IN"
+    },
+    "telephone": "+919310503412",
+    "openingHours": "Mo-Su 10:00-21:00",
+    "geo": { "@type": "GeoCoordinates", "latitude": 28.6441, "longitude": 77.1387 },
+    "url": "https://28degreesalon.com",
+    "priceRange": "₹₹₹",
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "200" }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Grain Overlay -->
+  <svg class="grain-overlay" aria-hidden="true">
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/></filter>
+    <rect width="100%" height="100%" filter="url(#grain)"/>
+  </svg>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ======================== NAVBAR ======================== -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-brand">28°</a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html#services" class="nav-link active">Services</a>
+      <a href="bridal.html" class="nav-link">Bridal</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="journal.html" class="nav-link">Journal</a>
+      <a href="https://wa.me/919310503412?text=Hi%2C%20I%E2%80%99d%20like%20to%20book%20an%20appointment%20at%2028%20Degree%20Salon" target="_blank" rel="noopener" class="nav-link nav-cta">Book Now</a>
+    </div>
+    <button class="nav-hamburger" id="navHamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html#services" class="mobile-link">Services</a>
+    <a href="bridal.html" class="mobile-link">Bridal</a>
+    <a href="about.html" class="mobile-link">About</a>
+    <a href="journal.html" class="mobile-link">Journal</a>
+    <a href="https://wa.me/919310503412?text=Hi%2C%20I%E2%80%99d%20like%20to%20book%20an%20appointment%20at%2028%20Degree%20Salon" target="_blank" rel="noopener" class="mobile-link">Book Now</a>
+  </div>
+
+  <!-- Page Transition Curtain -->
+  <div class="page-curtain" id="pageCurtain">
+    <span class="curtain-logo">28°</span>
+  </div>
+
+  <!-- ======================== HERO ======================== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1400&q=80" alt="28 Degree Salon luxury interior" loading="eager" />
+    </div>
+    <div class="hero-gradient"></div>
+    <div class="hero-content">
+      <p class="hero-part1">Colour as</p>
+      <h1 class="hero-part2">Art.</h1>
+      <p class="hero-sub">Precision hair colour, bridal transformation &amp; skin renewal — born in Ramesh Nagar, Delhi.</p>
+      <a href="https://wa.me/919310503412?text=Hi%2C%20I%E2%80%99d%20like%20to%20book%20an%20appointment%20at%2028%20Degree%20Salon" target="_blank" rel="noopener" class="hero-cta">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        <span>Book a Consultation</span>
+      </a>
+    </div>
+    <div class="scroll-indicator" id="scrollIndicator">
+      <span class="scroll-line"></span>
+    </div>
+  </section>
+
+  <!-- ======================== SERVICES ======================== -->
+  <section class="section services" id="services">
+    <div class="section-inner">
+      <span class="micro-label">— 01 / RITUAL</span>
+      <h2 class="section-heading">Signature <em>Services</em></h2>
+
+      <div class="ritual-cards">
+        <!-- Card 1: Colour Spectrum Dial -->
+        <div class="ritual-card" id="colourCard">
+          <span class="card-label">/ COLOUR INTELLIGENCE</span>
+          <h3 class="card-heading">Precision Hair Colour</h3>
+          <p class="card-sub">Expert colour analysis and bespoke formulations. Every shade calibrated to your skin tone, lifestyle, and light.</p>
+          <div class="colour-dial">
+            <svg viewBox="0 0 200 200" class="dial-svg">
+              <defs>
+                <linearGradient id="spectrumGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" style="stop-color:#B8860B"/>
+                  <stop offset="25%" style="stop-color:#C9A84C"/>
+                  <stop offset="50%" style="stop-color:#8B6914"/>
+                  <stop offset="75%" style="stop-color:#D4AF37"/>
+                  <stop offset="100%" style="stop-color:#A0522D"/>
+                </linearGradient>
+              </defs>
+              <circle cx="100" cy="100" r="80" fill="none" stroke="#2C2C2C" stroke-width="2"/>
+              <path d="M 100 20 A 80 80 0 1 1 20 100" fill="none" stroke="url(#spectrumGrad)" stroke-width="4" stroke-linecap="round"/>
+              <line x1="100" y1="100" x2="100" y2="30" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" class="dial-needle"/>
+              <circle cx="100" cy="100" r="4" fill="#C9A84C"/>
+            </svg>
+            <div class="dial-readout">
+              <span class="readout-swatch" id="swatchName">Warm Ash</span>
+              <span class="readout-desc">Undertone: Neutral Warm</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Transformation Diptych -->
+        <div class="ritual-card" id="diptychCard">
+          <span class="card-label">/ BRIDAL TRANSFORMATION</span>
+          <h3 class="card-heading">Bridal Transformation</h3>
+          <p class="card-sub">From consultation to the final look — your bridal day, reimagined with precision and artistry.</p>
+          <div class="diptych">
+            <div class="diptych-panel diptych-before">
+              <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=600&q=80" alt="Before bridal transformation" loading="lazy"/>
+              <span class="diptych-label">BEFORE</span>
+            </div>
+            <div class="diptych-panel diptych-after">
+              <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600&q=80" alt="After bridal transformation" loading="lazy"/>
+              <span class="diptych-label">AFTER</span>
+            </div>
+            <div class="diptych-slider" id="diptychSlider">
+              <div class="slider-handle"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Skin Signal Monitor -->
+        <div class="ritual-card" id="skinCard">
+          <span class="card-label">/ SKIN DIAGNOSTICS</span>
+          <h3 class="card-heading">Botox &amp; Skin Renewal</h3>
+          <p class="card-sub">Clinical-grade treatments with visible, measurable results. Your skin, decoded and renewed.</p>
+          <div class="skin-monitor">
+            <div class="monitor-status"><span class="pulse-dot"></span> LIVE ANALYSIS</div>
+            <div class="monitor-row" data-metric="hydration">
+              <span class="monitor-label">HYDRATION LEVEL</span>
+              <span class="monitor-bar"><span class="bar-fill" style="--fill:84%"></span></span>
+              <span class="monitor-val">84%</span>
+            </div>
+            <div class="monitor-row" data-metric="elasticity">
+              <span class="monitor-label">ELASTICITY INDEX</span>
+              <span class="monitor-bar"><span class="bar-fill" style="--fill:71%"></span></span>
+              <span class="monitor-val">71%</span>
+            </div>
+            <div class="monitor-row" data-metric="luminosity">
+              <span class="monitor-label">LUMINOSITY SCORE</span>
+              <span class="monitor-bar"><span class="bar-fill" style="--fill:96%"></span></span>
+              <span class="monitor-val">96%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== PHILOSOPHY ======================== -->
+  <section class="section philosophy" id="story">
+    <div class="philosophy-bg"></div>
+    <div class="section-inner philosophy-inner">
+      <span class="micro-label">— 02 / PHILOSOPHY</span>
+      <div class="manifesto">
+        <p class="manifesto-line1" id="manifesto1">Most salons offer a service.</p>
+        <p class="manifesto-line2" id="manifesto2">We deliver a <em>ritual.</em></p>
+      </div>
+      <p class="manifesto-sub">— established Ramesh Nagar, Delhi —</p>
+      <p class="manifesto-credits">Under the hands of <strong>Mr. Saqib</strong> and <strong>Karan</strong>, every chair becomes a stage for transformation.</p>
+    </div>
+  </section>
+
+  <!-- ======================== PROCESS ======================== -->
+  <section class="section process" id="process">
+    <div class="section-inner">
+      <span class="micro-label">— 03 / PROTOCOL</span>
+      <h2 class="section-heading">The <em>Ritual</em> Sequence</h2>
+    </div>
+    <div class="process-stack" id="processStack">
+      <div class="process-card" data-step="1">
+        <div class="process-bg">
+          <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=1200&q=60" alt="" loading="lazy" />
+        </div>
+        <div class="process-canvas" id="canvas1">
+          <svg viewBox="0 0 400 400" class="rotating-circles">
+            <circle cx="200" cy="200" r="150" fill="none" stroke="#C9A84C" stroke-width="0.5" opacity="0.3" class="ring-outer"/>
+            <circle cx="210" cy="190" r="100" fill="none" stroke="#C9A84C" stroke-width="0.5" opacity="0.5" class="ring-inner"/>
+          </svg>
+        </div>
+        <div class="process-content">
+          <span class="step-num">01 /</span>
+          <h3 class="step-title">Consultation</h3>
+          <p class="step-desc">We listen before we touch. Your vision, your lifestyle, your hair's natural character — all mapped before a single tool is lifted.</p>
+        </div>
+      </div>
+      <div class="process-card" data-step="2">
+        <div class="process-bg">
+          <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1200&q=60" alt="" loading="lazy" />
+        </div>
+        <div class="process-canvas" id="canvas2">
+          <svg viewBox="0 0 400 400" class="laser-grid">
+            <line x1="0" y1="200" x2="400" y2="200" stroke="#C9A84C" stroke-width="2" opacity="0.6" class="laser-line"/>
+            <!-- dots generated via JS -->
+          </svg>
+        </div>
+        <div class="process-content">
+          <span class="step-num">02 /</span>
+          <h3 class="step-title">Transformation</h3>
+          <p class="step-desc">Precision meets artistry. Every cut, colour, or treatment executed with the focus of a craftsman and the eye of an artist.</p>
+        </div>
+      </div>
+      <div class="process-card" data-step="3">
+        <div class="process-bg">
+          <img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?w=1200&q=60" alt="" loading="lazy" />
+        </div>
+        <div class="process-canvas" id="canvas3">
+          <svg viewBox="0 0 400 100" class="ekg-svg">
+            <polyline points="0,50 50,50 70,20 90,80 110,40 130,50 200,50 220,30 240,70 260,50 400,50" fill="none" stroke="#C9A84C" stroke-width="2" class="ekg-line"/>
+          </svg>
+        </div>
+        <div class="process-content">
+          <span class="step-num">03 /</span>
+          <h3 class="step-title">Aftercare</h3>
+          <p class="step-desc">The transformation doesn't end at the mirror. Personalised aftercare prescriptions to sustain your look between visits.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== PORTFOLIO ======================== -->
+  <section class="section portfolio" id="portfolio">
+    <div class="section-inner">
+      <span class="micro-label">/ THE ARCHIVE</span>
+      <h2 class="section-heading">Our <em>Work</em></h2>
+
+      <div class="filter-row">
+        <button class="filter-pill active" data-filter="all">All</button>
+        <button class="filter-pill" data-filter="hair">Hair</button>
+        <button class="filter-pill" data-filter="bridal">Bridal</button>
+        <button class="filter-pill" data-filter="skin">Skin</button>
+        <button class="filter-pill" data-filter="nails">Nails</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item" data-cat="hair" style="--ar:3/4">
+          <img src="images/hair-color-1.jpg" alt="Precision hair colour work" loading="lazy"/>
+          <div class="gallery-overlay"><span>Hair Colour</span></div>
+        </div>
+        <div class="gallery-item" data-cat="bridal" style="--ar:1/1">
+          <img src="images/makeup-1.png" alt="Bridal makeup styling" loading="lazy"/>
+          <div class="gallery-overlay"><span>Bridal</span></div>
+        </div>
+        <div class="gallery-item" data-cat="hair" style="--ar:2/3">
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&q=80" alt="Styled hair luxury salon" loading="lazy"/>
+          <div class="gallery-overlay"><span>Hair Styling</span></div>
+        </div>
+        <div class="gallery-item" data-cat="skin" style="--ar:3/4">
+          <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&q=80" alt="Skin treatment" loading="lazy"/>
+          <div class="gallery-overlay"><span>Skin Treatment</span></div>
+        </div>
+        <div class="gallery-item" data-cat="bridal" style="--ar:1/1">
+          <img src="images/makeup-2.webp" alt="Bridal transformation" loading="lazy"/>
+          <div class="gallery-overlay"><span>Bridal Makeup</span></div>
+        </div>
+        <div class="gallery-item" data-cat="bridal" style="--ar:3/4">
+          <img src="images/makeup-3.jpeg" alt="Bridal makeup look" loading="lazy"/>
+          <div class="gallery-overlay"><span>Bridal</span></div>
+        </div>
+        <div class="gallery-item" data-cat="nails" style="--ar:1/1">
+          <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80" alt="Luxury nail art" loading="lazy"/>
+          <div class="gallery-overlay"><span>Nails</span></div>
+        </div>
+        <div class="gallery-item" data-cat="skin" style="--ar:2/3">
+          <img src="images/before-after-makeup.jpg" alt="Before and after skin renewal" loading="lazy"/>
+          <div class="gallery-overlay"><span>Skin Renewal</span></div>
+        </div>
+        <div class="gallery-item" data-cat="hair" style="--ar:3/4">
+          <img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=600&q=80" alt="Styled hair portrait" loading="lazy"/>
+          <div class="gallery-overlay"><span>Hair Styling</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== REVIEWS ======================== -->
+  <section class="section reviews" id="reviews">
+    <div class="section-inner">
+      <span class="micro-label">/ CLIENT VOICES</span>
+      <h2 class="section-heading">What They <em>Say</em></h2>
+      <div class="rating-badge">4.9 ★ on Google</div>
+
+      <div class="review-featured">
+        <div class="review-card featured">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"My hair was in the worst condition — tangled beyond belief. Mr. Saqib spent 7 hours detangling and restoring it without cutting a single inch. No other salon in Delhi would have had the patience or the skill. Absolute miracle workers."</p>
+          <div class="review-author">
+            <div class="author-avatar">DG</div>
+            <div>
+              <strong>Deepa Gandhi</strong>
+              <span class="review-date">Google Review</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Professional team, warm atmosphere, excellent service. They listened to exactly what I wanted and delivered beyond expectations. My go-to salon now."</p>
+          <div class="review-author">
+            <div class="author-avatar">SS</div>
+            <div>
+              <strong>Shahzadi Salmani</strong>
+              <span class="review-date">Google Review</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-ticker" id="reviewTicker">
+        <div class="ticker-track">
+          <span class="ticker-item">"7 hours of patience and skill — no one else would do that." — Deepa Gandhi</span>
+          <span class="ticker-divider">✦</span>
+          <span class="ticker-item">"Professional team, warm atmosphere, excellent service." — Shahzadi Salmani</span>
+          <span class="ticker-divider">✦</span>
+          <span class="ticker-item">"Clean haircut, aesthetic interior, friendly staff — highly recommend." — Tushar Malhotra</span>
+          <span class="ticker-divider">✦</span>
+          <span class="ticker-item">"Hygienic, neat, and the results speak for themselves." — Daksham Makan</span>
+          <span class="ticker-divider">✦</span>
+          <!-- Duplicate for seamless loop -->
+          <span class="ticker-item">"7 hours of patience and skill — no one else would do that." — Deepa Gandhi</span>
+          <span class="ticker-divider">✦</span>
+          <span class="ticker-item">"Professional team, warm atmosphere, excellent service." — Shahzadi Salmani</span>
+          <span class="ticker-divider">✦</span>
+          <span class="ticker-item">"Clean haircut, aesthetic interior, friendly staff — highly recommend." — Tushar Malhotra</span>
+          <span class="ticker-divider">✦</span>
+          <span class="ticker-item">"Hygienic, neat, and the results speak for themselves." — Daksham Makan</span>
+          <span class="ticker-divider">✦</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== BOOKING CTA ======================== -->
+  <section class="section booking" id="booking">
+    <div class="booking-bg">
+      <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1400&q=80" alt="" loading="lazy" aria-hidden="true"/>
+    </div>
+    <div class="booking-glow"></div>
+    <div class="booking-card">
+      <span class="micro-label">/ RESERVE YOUR CHAIR</span>
+      <h2 class="booking-heading">Begin Your <em>Transformation</em></h2>
+      <p class="booking-address">18-2, Bal Krishna Thapar Marg, Block E, Ramesh Nagar, Delhi 110026</p>
+      <p class="booking-hours">Open daily · Closes 9 PM</p>
+
+      <a href="https://wa.me/919310503412?text=Hi%2C%20I%E2%80%99d%20like%20to%20book%20an%20appointment%20at%2028%20Degree%20Salon" target="_blank" rel="noopener" class="booking-btn primary">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        Book via WhatsApp
+      </a>
+      <span class="booking-or">or</span>
+      <a href="tel:+919310503412" class="booking-btn secondary">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call 093105 03412
+      </a>
+    </div>
+  </section>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer" id="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3 class="footer-logo">28°</h3>
+        <p class="footer-tagline"><em>Where luxury meets transformation.</em></p>
+        <p class="footer-city">Ramesh Nagar, Delhi · Est. 2017</p>
+      </div>
+      <div class="footer-nav">
+        <a href="index.html#services">Services</a>
+        <a href="bridal.html">Bridal</a>
+        <a href="about.html">About</a>
+        <a href="journal.html">Journal</a>
+        <a href="https://wa.me/919310503412?text=Hi%2C%20I%E2%80%99d%20like%20to%20book%20an%20appointment%20at%2028%20Degree%20Salon" target="_blank" rel="noopener">Book Now</a>
+        <a href="index.html#reviews">Reviews</a>
+      </div>
+      <div class="footer-connect">
+        <a href="https://instagram.com/28degreesalonofficial" target="_blank" rel="noopener">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          @28degreesalonofficial
+        </a>
+        <a href="tel:+919310503412">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          093105 03412
+        </a>
+        <p class="footer-address">18-2, Bal Krishna Thapar Marg,<br/>Block E, Ramesh Nagar, Delhi 110026</p>
+        <a href="https://maps.google.com/?q=28+Degree+Unisex+Salon+Ramesh+Nagar+Delhi" target="_blank" rel="noopener">Get Directions →</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2025 28 Degree Unisex Salon. All rights reserved.</span>
+      <span class="footer-status">System Online <span class="status-dot">●</span></span>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/919310503412?text=Hi%2C%20I%E2%80%99d%20like%20to%20book%20an%20appointment%20at%2028%20Degree%20Salon" target="_blank" rel="noopener" class="floating-wa" id="floatingWA" aria-label="Chat on WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- GSAP CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
